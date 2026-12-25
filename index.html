@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speed Bike Showroom</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, sans-serif; background: #111; color: #eee; line-height: 1.6; }
+    nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 16px 8%; background: #000; }
+    nav a { color: #eee; text-decoration: none; margin-right: 16px; }
+    header { text-align: center; padding: 100px 20px; background: linear-gradient(135deg, #b91c1c, #111); }
+    header h1 { font-size: 2.5rem; }
+    .btn { display: inline-block; margin-top: 20px; padding: 10px 26px; background: #fff; color: #111; border-radius: 30px; text-decoration: none; }
+    section { padding: 50px 8%; text-align: center; }
+    h2 { color: #ef4444; margin-bottom: 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: #1f1f1f; padding: 24px; border-radius: 12px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-8px); }
+    .icon { font-size: 4rem; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #444; padding: 10px; }
+    form { max-width: 360px; margin: auto; display: grid; gap: 12px; }
+    input, select, button { padding: 10px; border-radius: 6px; border: none; font-size: 1rem; }
+    button { background: #ef4444; color: #fff; }
+    footer { text-align: center; padding: 20px; background: #000; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <strong>SPEED BIKES</strong>
+    <div><a href="#bikes">Bikes</a><a href="#compare">Compare</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header>
+    <h1>Ride Your Dream</h1>
+    <p>City, sports aur cruiser bikes ek jagah</p>
+    <a class="btn" href="#bikes">View Bikes</a>
+  </header>
+
+  <section id="bikes">
+    <h2>Our Bikes</h2>
+    <div class="grid">
+      <div class="card"><div class="icon">🏍️</div><h3>City 110</h3><p>Daily use ke liye</p><p>₹75,000</p></div>
+      <div class="card"><div class="icon">🏍️</div><h3>Sport 200</h3><p>Fast aur stylish</p><p>₹1,40,000</p></div>
+      <div class="card"><div class="icon">🏍️</div><h3>Cruiser 350</h3><p>Lambe safar ke liye</p><p>₹2,00,000</p></div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <h2>Compare</h2>
+    <table>
+      <tr><th>Model</th><th>Engine</th><th>Mileage</th><th>Weight</th></tr>
+      <tr><td>City 110</td><td>110 cc</td><td>65 kmpl</td><td>110 kg</td></tr>
+      <tr><td>Sport 200</td><td>200 cc</td><td>40 kmpl</td><td>155 kg</td></tr>
+      <tr><td>Cruiser 350</td><td>350 cc</td><td>35 kmpl</td><td>190 kg</td></tr>
+    </table>
+  </section>
+
+  <section id="contact">
+    <h2>Book a Test Ride</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select><option>City 110</option><option>Sport 200</option><option>Cruiser 350</option></select>
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <footer>Speed Bikes (demo project)</footer>
+
+</body>
+</html>
